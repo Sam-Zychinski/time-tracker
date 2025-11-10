@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Biweekly Work Tracker</title>
+  <!-- Correct CSS filename -->
+  <link rel="stylesheet" href="timetracking.css" />
+  <!-- jsPDF for PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Biweekly Work Tracker</h1>
+    <div class="controls">
+      <label>
+        Start date:
+        <input type="date" id="startDate" />
+      </label>
+      <label>
+        Days:
+        <input type="number" id="numDays" min="1" max="31" value="14" />
+      </label>
+      <button id="generateGridBtn">Generate</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="grid-section">
+      <div id="gridHeader" class="grid-header"></div>
+      <div id="timeGrid" class="time-grid"></div>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Summary</h2>
+      <p><strong>Total hours this period:</strong> <span id="totalHours">0.00</span></p>
+      <div id="dailyTotals"></div>
+
+      <h2>Notes for selected day</h2>
+      <p id="selectedDayLabel">No day selected</p>
+      <textarea id="dayNotes" rows="6" placeholder="What did you work on?"></textarea>
+      <button id="saveNotesBtn">Save Notes</button>
+
+      <h2>Export</h2>
+      <button id="exportCsvBtn">Export CSV</button>
+      <button id="exportPdfBtn">Export PDF</button>
+    </aside>
+  </main>
+
+  <!-- Correct JS filename -->
+  <script src="timetracking.js"></script>
+</body>
+</html>

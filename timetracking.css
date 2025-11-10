@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #23395d;
+  color: #fff;
+  padding: 10px 16px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.controls label {
+  margin-right: 12px;
+  font-size: 14px;
+}
+
+.controls input {
+  margin-left: 4px;
+}
+
+.layout {
+  display: flex;
+  height: calc(100vh - 56px);
+}
+
+.grid-section {
+  flex: 1;
+  overflow: auto;
+  padding: 10px;
+}
+
+.grid-header {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1px;
+  background: #ddd;
+  margin-left: 60px; /* room for time labels */
+}
+
+.grid-header .day-header {
+  background: #fff;
+  padding: 4px 6px;
+  text-align: center;
+  font-size: 12px;
+  min-width: 90px;
+  border-right: 1px solid #eee;
+  cursor: pointer;
+}
+
+.time-grid {
+  display: flex;
+}
+
+.time-column {
+  width: 60px;
+  flex: 0 0 60px;
+}
+
+.time-label {
+  height: 18px;
+  font-size: 10px;
+  text-align: right;
+  padding-right: 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.days-grid {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1px;
+  flex: 1;
+}
+
+.day-column {
+  display: grid;
+  gap: 1px;
+  background: #ddd;
+}
+
+.slot {
+  background: #fff;
+  height: 18px; /* 96 quarter-hour slots × 18px = ~1728px tall */
+  cursor: pointer;
+}
+
+.slot.worked {
+  background: rgba(0, 148, 255, 0.8);
+}
+
+.slot:hover {
+  outline: 1px solid #ffcc00;
+}
+
+.sidebar {
+  width: 240px;
+  background: #fff;
+  border-left: 1px solid #ddd;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+#dailyTotals p {
+  margin: 3px 0;
+  font-size: 13px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  font-size: 13px;
+}
+
+button {
+  cursor: pointer;
+  margin-top: 6px;
+  display: inline-block;
+  background: #23395d;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+button:hover {
+  background: #1c2e4a;
+}
